@@ -22,7 +22,6 @@ The required command prefix is left out
 * Example: message bill I'm late
 * listen for: message [to] {contact} {msgText}
 
-
 * Name of command: message
 * Example: text bill I'm late
 * listen for: text [to] {contact} {msgText}
@@ -32,8 +31,8 @@ This commands will send a message to a contact. msgText is `Dictation` or `Short
 ### Mute ###
 
 * Name of command: mute
-*Example: mute group chat
-*listen for: mute {groupChat}
+* Example: mute group chat
+* listen for: mute {groupChat}
 
 This command will turn off notifications for a chat
 
