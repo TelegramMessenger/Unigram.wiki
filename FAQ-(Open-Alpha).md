@@ -16,19 +16,30 @@
 
 # Q&A:
 **Q: What is the most current Insider version?**
+
 A: The most current Insider version is: **0.1.9.65**
 
-Q: Which packages are currently available?
+
+**Q: Which packages are currently available?**
+
 A: We currently only have **ARM**-packages available.
 
-Q: How can I install a package?
+
+**Q: How can I install a package?**
+
 A: Easy! Download the package from our link [here](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/app_versions/22) and you can install it right away on Mobile. On PC (or tablet) you'll have to install a certificate first (which you can download from here). After that, you can install the package just fine too. :)
 
-Q: There is a bug with the Sticker-button!
+
+**Q: There is a bug with the Sticker-button!**
+
 A: That's not a bug, it's a feature. ;)
 
-Q: How can we contact you?
+
+**Q: How can we contact you?**
+
 A: When you find a bug or have an suggestion, please create a new issue [here](https://github.com/UnigramDev/Unigram/issues) or send us feedback via the HockeyApp link. All other feedback can be send via this link: [Feeback](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/feedback/new)
 
-Q: Can I have a cookie?
+
+**Q: Can I have a cookie?**
+
 A: No.
