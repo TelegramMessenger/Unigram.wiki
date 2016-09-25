@@ -37,7 +37,9 @@ A: That's not a bug, it's a feature. ;)
 
 **Q: How can we contact you?**
 
-A: When you find a bug or have an suggestion, please create a new issue [here](https://github.com/UnigramDev/Unigram/issues) or send us feedback via the HockeyApp link. All other feedback can be send via this link: [Feeback](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/feedback/new)
+A: When you find a bug or have an suggestion, please create a new issue [here](https://github.com/UnigramDev/Unigram/issues) or send us feedback via the HockeyApp link. Please tell us how you made this bug happen, or what you saw/did prior to it.
+
+All other feedback can be send via this link: [Feedback](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/feedback/new)
 
 
 **Q: Can I have a cookie?**
