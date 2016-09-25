@@ -14,7 +14,7 @@
 
 # Q&A:
 **Q: What is the most current Insider version?**
-A: The most current Insider version is: **0.1.9.69**
+A: The most current Insider version is: **0.1.9.65**
 
 Q: Which packages are currently available?
 A: We currently have **ARM**, **x86** and **x64**-packages available.
