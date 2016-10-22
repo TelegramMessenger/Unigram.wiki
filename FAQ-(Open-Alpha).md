@@ -1,4 +1,4 @@
-(_Last update: 22-10-2016, 13:55 UTC_)
+(_Last update: 22-10-2016, 16:26 UTC_)
 
 # Known bugs:
 * The borders of the login page get cut off on small devices (like the 435).
@@ -23,9 +23,9 @@ A: The most current Insider version is: **0.1.28.84**
 A: We currently only have **ARM**-packages available.
 
 
-**Q: How can I install a ARM package?**
+**Q: How can I install an ARM package?**
 
-A: Easy! Download the package from our link [here](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/app_versions/22) and you can install it right away on Mobile. :)
+A: Easy! Download the package from our link [here](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/) and you can install it right away on Mobile. :)
 
 
 **Q: How do I test this on my x86/x64 PC or Tablet?**
