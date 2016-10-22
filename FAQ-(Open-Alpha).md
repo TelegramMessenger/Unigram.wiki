@@ -4,7 +4,7 @@
 * The borders of the login page get cut off on small devices (like the 435).
 
 # Known missing features:
-* It's not possible to an attachment any other than photos (video, location, file or contact).
+* It's not possible to any attachment other than photos (video, location, file or contact).
 * You can't record a voice message.
 * You can't pin an chat to Start.
 * It's not possible to forward a message.
