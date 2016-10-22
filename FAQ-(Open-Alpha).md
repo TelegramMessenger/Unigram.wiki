@@ -1,12 +1,10 @@
-(_Last update: 25-09-2016, 23:45 UTC_)
+(_Last update: 22-10-2016, 13:55 UTC_)
 
 # Known bugs:
-* Chats do not automatically refresh when a new message arrives.
 * The borders of the login page get cut off on small devices (like the 435).
 
 # Known missing features:
-* Channels are not supported.
-* It's not possible to an attachment (photo, video, location, file or contact).
+* It's not possible to an attachment any other than photos (video, location, file or contact).
 * You can't record a voice message.
 * You can't pin an chat to Start.
 * It's not possible to forward a message.
@@ -17,7 +15,7 @@
 # Q&A:
 **Q: What is the most current Insider version?**
 
-A: The most current Insider version is: **0.1.9.65**
+A: The most current Insider version is: **0.1.28.84**
 
 
 **Q: Which packages are currently available?**
@@ -25,9 +23,14 @@ A: The most current Insider version is: **0.1.9.65**
 A: We currently only have **ARM**-packages available.
 
 
-**Q: How can I install a package?**
+**Q: How can I install a ARM package?**
 
-A: Easy! Download the package from our link [here](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/app_versions/22) and you can install it right away on Mobile. On PC (or tablet) you'll have to install a certificate first (which you can download from here). After that, you can install the package just fine too. :)
+A: Easy! Download the package from our link [here](https://rink.hockeyapp.net/apps/7d36a4260af54125bbf6db407911ed3b/app_versions/22) and you can install it right away on Mobile. :)
+
+
+**Q: How do I test this on my x86/x64 PC or Tablet?**
+
+A: You'll have to compile and deploy the "insiders" branch of this repository using the Visual Studio 2015. Make sure you have Redstone SDK (version 14393) installed on your PC before you compile. Please refer to README.md for adding the API keys.
 
 
 **Q: There is a bug with the Sticker-button!**
