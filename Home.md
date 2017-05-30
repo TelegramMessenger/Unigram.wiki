@@ -2,5 +2,8 @@
 <img src="http://unigram.me/img/meta/facebook/banner.jpg" width="60%" alt="Unigram banner">
 </p>
 
-## What is Unigram?
-Unigram is an open-source third-party Telegram client, developed by the community for the community specifically for the Windows 10 platform.
+Unigram is a third-party Telegram client specifically designed for the Windows 10 platform. 
+
+In fact, thanks to the [Universal Windows Platform](https://docs.microsoft.com/en-us/windows/uwp/get-started/whats-a-uwp), Unigram can run on virtually any Windows 10 device providing a seamless, performant and consistent user experience.
+
+Furthermore, the project is open-source built by the community for the community, providing the best transparency possible.
