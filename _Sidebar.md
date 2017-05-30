@@ -1,6 +1,7 @@
 **User Manual**
 
 **Development**
+* [Voice commands](https://github.com/UnigramDev/Unigram/wiki/Voice-commands)
 
 **Support**
 * [Contact](https://github.com/UnigramDev/Unigram/wiki/Contact)
