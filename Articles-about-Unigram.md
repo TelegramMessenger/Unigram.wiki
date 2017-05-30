@@ -1,5 +1,10 @@
 A collection of media articles about Unigram ordered by country, from most recent to oldest.
 
+### India
+* 2017-05-26 [Windows Latest - UWP Unigram App updated with Calls functionality and more in latest update](http://www.windowslatest.com/2017/05/26/uwp-unigram-app-updated-calls-functionality-latest-update/)
+* 2017-04-14 [Windows Latest - Unigram for Windows 10 and Windows 10 Mobile updated with new features](http://www.windowslatest.com/2017/04/14/unigram-windows-10-windows-10-mobile-updated-new-features/)
+* 2017-03-27 [Windows Latest - Unigram UWP app now available in Preview](http://www.windowslatest.com/2017/03/27/unigram-uwp-app-now-available-preview/)
+
 ### Italy
 * 2017-05-26 [WindowsBlogItalia - Unigram si aggiorna con chiamate, video messaggi e pagamenti](https://www.windowsblogitalia.com/2017/05/unigram-chiamate-e-altro/)
 * 2017-03-27 [Windows Lover - Unigram Preview: il client alternativo per Telegram sbarca sullo Store di Windows 10](http://windowslover.it/unigram-preview-client-alternativo-telegram-sbarca-sullo-store-windows-10.html)
@@ -12,8 +17,12 @@ A collection of media articles about Unigram ordered by country, from most recen
 ### Spain
 * 2017-05-26 [WinPhone metro - Unigram recibe una actualización, ¡no te pierdas las mejoras!](https://winphonemetro.com/2017/05/unigram-uwp-llamadas-voz-pagos-mensajes-video-telescope)
 * 2017-03-27 [MicrosoftInsider.es - La Preview de Unigram, el mejor cliente de Telegram, llega a la tienda de Windows 10](http://www.microsoftinsider.es/121816/la-preview-unigram-mejor-cliente-telegram-llega-la-tienda-windows-10/)
+* 2017-03-27 [OneWindows - Unigram ya tiene su aplicación UWP disponible en la tienda como Preview](http://onewindows.es/2017/03/unigram-ya-aplicacion-uwp-disponible-la-tienda-preview/)
 * 2016-12-08 [WinPhone metro - Unigram, el cliente no oficial de Telegram ya funciona en PC y tabletas con Windows 10](https://winphonemetro.com/2016/12/descargar-unigram-cliente-no-oficial-telegram-windows-10-app-universal)
 * 2016-09-20 [MicrosoftInsider.es - Unigram, un cliente UWP de Telegram con gran futuro](http://www.microsoftinsider.es/113144/unigram-cliente-uwp-telegram-gran-futuro/)
 
 ### United Kingdom
 * 2017-03-27 [MSPoweruser - Unigram UWP app for Telegram messaging network now available in Preview](https://mspoweruser.com/unigram-uwp-app-telegram-messaging-network-now-available-preview/)
+
+### United States
+* 2016-08-02 [OnMSFT - Third-party Universal Telegram app, Unigram, is still coming to Windows 10](https://www.onmsft.com/news/third-party-universal-telegram-app-unigram-still-coming-windows-10)
