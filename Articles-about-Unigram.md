@@ -1,6 +1,6 @@
 A collection of media articles about Unigram ordered by country, from most recent to oldest. Date Format is YYYY-MM-DD.
 
-A total of 50 articles from 12 countries where written.
+50 articles, 26 unique websites, 12 countries 💖
 
 ### Brazil
 * 2017-05-26 [tudocelular.com - Antes do oficial: Unigram, cliente para Telegram, recebe suporte a chamadas VOIP e outras novidades](https://www.tudocelular.com/windows/noticias/n94061/unigram-cliente-telegram-chamada-voz.html)
@@ -25,13 +25,13 @@ A total of 50 articles from 12 countries where written.
 
 ### Iran
 * 2017-05-25 [Winten.ir - یونیگرام آلفا به ورژن 0.2.157 آپدیت شد - وینتن](http://winten.ir/6438/%DB%8C%D9%88%D9%86%DB%8C%DA%AF%D8%B1%D8%A7%D9%85-%D8%A2%D9%84%D9%81%D8%A7-%D8%A8%D9%87-%D9%88%D8%B1%DA%98%D9%86-0-2-157-%D8%A2%D9%BE%D8%AF%DB%8C%D8%AA-%D8%B4%D8%AF/)
-* 2017-04-13 [Aggiornamenti Lumia - Unigram per Windows 10 e Windows 10 Mobile si aggiorna con diverse novità](http://www.aggiornamentilumia.it/2017/04/13/unigram-per-windows-10-e-windows-10-mobile-si-aggiorna-con-diverse-novita/)
 * 2017-03-27 [winphone.ir - اپلیکیشن یونیورسال Unigram Preview (کلاینت غیر رسمی تلگرام) وارد استور ویندوز شد!](http://winphone.ir/unigram-preview-third-party-telegram-client-now-available-on-the-windows-10-store/)
 * 2017-03-26 [Winten.ir - اپلیکیشن Unigram Preview،کلاینت غیر رسمی تلگرام در استور ویندوز 10 منتشر شد - وینتن](http://winten.ir/6172/%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-unigram-preview%D8%8C%DA%A9%D9%84%D8%A7%DB%8C%D9%86%D8%AA-%D8%BA%DB%8C%D8%B1-%D8%B1%D8%B3%D9%85%DB%8C-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1/)
 * 2016-07-23 [winphone.ir - گروهی از توسعه دهندگان در حال کار بر روی اپلیکیشن غیر رسمی تلگرام یونیورسال می باشند!](http://winphone.ir/a-team-of-developers-are-working-on-unofficial-uwp-telegram-app/)
 
 ### Italy
 * 2017-05-26 [WindowsBlogItalia - Unigram si aggiorna con chiamate, video messaggi e pagamenti](https://www.windowsblogitalia.com/2017/05/unigram-chiamate-e-altro/)
+* 2017-04-13 [Aggiornamenti Lumia - Unigram per Windows 10 e Windows 10 Mobile si aggiorna con diverse novità](http://www.aggiornamentilumia.it/2017/04/13/unigram-per-windows-10-e-windows-10-mobile-si-aggiorna-con-diverse-novita/)
 * 2017-04-02 [WinAir - Unigram](http://winair.altervista.org/unigram/)
 * 2017-03-27 [Windows Lover - Unigram Preview: il client alternativo per Telegram sbarca sullo Store di Windows 10](http://windowslover.it/unigram-preview-client-alternativo-telegram-sbarca-sullo-store-windows-10.html)
 * 2017-03-27 [WindowsBlogItalia - Unigram, l’app non ufficiale di Telegram per Windows 10 ora nel Windows Store](https://www.windowsblogitalia.com/2017/03/unigram-windows-store/)
