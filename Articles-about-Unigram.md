@@ -1,4 +1,6 @@
-A collection of media articles about Unigram ordered by country, from most recent to oldest.
+A collection of media articles about Unigram ordered by country, from most recent to oldest. Date Format is YYYY-MM-DD.
+
+A total of 50 articles from 12 countries where written.
 
 ### Brazil
 * 2017-05-26 [tudocelular.com - Antes do oficial: Unigram, cliente para Telegram, recebe suporte a chamadas VOIP e outras novidades](https://www.tudocelular.com/windows/noticias/n94061/unigram-cliente-telegram-chamada-voz.html)
@@ -59,6 +61,7 @@ A collection of media articles about Unigram ordered by country, from most recen
 
 ### Spain
 * 2017-05-26 [WinPhone metro - Unigram recibe una actualización, ¡no te pierdas las mejoras!](https://winphonemetro.com/2017/05/unigram-uwp-llamadas-voz-pagos-mensajes-video-telescope)
+* 2017-05-15 [FayerWayer - Unigram, cliente universal de Telegram para Windows 10](https://www.fayerwayer.com/2017/05/unigram-cliente-universal-de-telegram-para-windows-10/)
 * 2017-03-27 [MicrosoftInsider.es - La Preview de Unigram, el mejor cliente de Telegram, llega a la tienda de Windows 10](http://www.microsoftinsider.es/121816/la-preview-unigram-mejor-cliente-telegram-llega-la-tienda-windows-10/)
 * 2017-03-27 [OneWindows - Unigram ya tiene su aplicación UWP disponible en la tienda como Preview](http://onewindows.es/2017/03/unigram-ya-aplicacion-uwp-disponible-la-tienda-preview/)
 * 2016-12-08 [WinPhone metro - Unigram, el cliente no oficial de Telegram ya funciona en PC y tabletas con Windows 10](https://winphonemetro.com/2016/12/descargar-unigram-cliente-no-oficial-telegram-windows-10-app-universal)
