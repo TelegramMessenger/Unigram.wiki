@@ -11,3 +11,16 @@ Tired of waiting, the young developer took the matter in his hands and summoned 
 
 So, on May 23, 2016, with the [initial commit](https://github.com/UnigramDev/Unigram/tree/5b75257c150ef2cc230fa2d27ee869c0fa62b217) Unigram was born.
 
+## Timetable
+A summary of the most important moments in Unigram history. Dates are in YYYY-MM-DD.
+
+| Date       | Event        |
+| ---------- |:-------------|
+| 2016-05-23 | Initial commit on GitHub |
+| 2016-11-24 | Unigram Insiders group reaches 100 members |
+| 2017-03-11 | Twitter account created |
+| 2017-03-27 | Alpha version released on the Microsoft Store |
+| 2017-04-14 | Website launched |
+| 2017-05-06 | Facebook Page launched |
+| 2017-05-17 | Unigram Insiders group reaches 250 members |
+
