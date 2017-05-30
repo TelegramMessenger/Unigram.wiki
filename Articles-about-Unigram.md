@@ -38,6 +38,12 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2016-09-21 [WindowsBlogItalia - Anteprima di Unigram, un nuovo client universale di Telegram per Windows 10](https://www.windowsblogitalia.com/2016/09/unigram-anteprima/)
 * 2016-07-07 [Windows Lover - Il progetto Unigram: un’app universale per Telegram](http://windowslover.it/progetto-unigram-telegram-uwp.html)
 
+### Mexico
+* 2017-05-16 [mediatelecom - Unigram, cliente universal de Telegram para Windows 10](http://www.mediatelecom.com.mx/~mediacom/index.php/tecnologia/software/item/137484-unigram,-cliente-universal-de-telegram-para-windows-10)
+
+### Portugal
+* 2016-09-27 [Windows Mobile Portugal - Quer uma aplicação universal do Telegram? Apresentamos-lhe o Unigram!](http://windowsmobileportugal.com/apps/quer-uma-aplicacao-universal-do-telegram-apresentamos-lhe-o-unigram/)
+
 ### Romania
 * 2016-08-05 [Windowsreport - Third-party Telegram app being developed for Windows 10](http://windowsreport.com/telegram-app-windows-10/)
 
