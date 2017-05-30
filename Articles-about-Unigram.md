@@ -29,6 +29,7 @@ A collection of media articles about Unigram ordered by country, from most recen
 
 ### Italy
 * 2017-05-26 [WindowsBlogItalia - Unigram si aggiorna con chiamate, video messaggi e pagamenti](https://www.windowsblogitalia.com/2017/05/unigram-chiamate-e-altro/)
+* 2017-04-02 [WinAir - Unigram](http://winair.altervista.org/unigram/)
 * 2017-03-27 [Windows Lover - Unigram Preview: il client alternativo per Telegram sbarca sullo Store di Windows 10](http://windowslover.it/unigram-preview-client-alternativo-telegram-sbarca-sullo-store-windows-10.html)
 * 2017-03-27 [WindowsBlogItalia - Unigram, l’app non ufficiale di Telegram per Windows 10 ora nel Windows Store](https://www.windowsblogitalia.com/2017/03/unigram-windows-store/)
 * 2017-03-27 [Tutto Windows - Unigram: ecco il client Telegram non ufficiale disponibile per Windows 10](http://www.tuttowindows.net/news/unigram-ecco-il-client-telegram-non-ufficiale-disponibile-per-windows-10-67812/)
