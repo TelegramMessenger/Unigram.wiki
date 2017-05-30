@@ -1,5 +1,8 @@
 A collection of media articles about Unigram ordered by country, from most recent to oldest.
 
+### Brazil
+* 2017-05-26 [tudocelular.com - Antes do oficial: Unigram, cliente para Telegram, recebe suporte a chamadas VOIP e outras novidades](https://www.tudocelular.com/windows/noticias/n94061/unigram-cliente-telegram-chamada-voz.html)
+
 ### Germany
 * 2017-05-26 [WindowsUnited - Unigram Windows (Phone) Update bringt Telefonfunktion und Videochat](https://windowsunited.de/2017/05/26/unigram-windows-phone-update-bringt-telefonfunktion-und-videochat/)
 * 2017-03-27 [WindowsUnited - Telegram Client: Unigram UWA ab jetzt im Windows Store erhältlich](https://windowsunited.de/2017/03/27/telegram-alternative-unigram-ab-jetzt-im-windows-store-erhaeltlich/)
