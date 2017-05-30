@@ -1,4 +1,9 @@
+**General Information**
+* [Home](https://github.com/UnigramDev/Unigram/wiki)
+* [History](https://github.com/UnigramDev/Unigram/wiki/History-of-Unigram)
+
 **User Manual**
+* [Intro](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Introduction)
 
 **Developer Manual**
 * [Voice commands](https://github.com/UnigramDev/Unigram/wiki/Voice-commands)
