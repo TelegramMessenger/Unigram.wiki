@@ -10,6 +10,7 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2017-03-27 [WindowsArea.de - Telegram UWP: Unigram ist ab sofort im Windows Store](https://windowsarea.de/2017/03/telegram-uwp-unigram-ist-ab-sofort-im-windows-store/)
 * 2017-04-02 [WindowsUnited - [AzS] Unigram – Das bessere Telegram?](https://windowsunited.de/2017/04/02/azs-unigram-das-bessere-telegram/)
 * 2016-11-29 [WindowsArea.de - Unigram: Fortschritt der Entwicklung der Telegram Universal App](https://windowsarea.de/2016/11/unigram-fortschritt-der-entwicklung-der-telegram-universal-app/)
+* 2016-09-30 [Dr Windows - Unigram: Aktueller Entwicklungsstand der Third-Party Telegram-App](https://www.drwindows.de/content/10992-unigram-aktueller-entwicklungsstand-third-party-telegram-app.html)
 * 2016-08-03 [Deskmodder.de - Windows 10 Mobile: Unigram – Telegram Client für Windows 10 steht als Preview bereit](https://www.deskmodder.de/blog/2016/08/03/windows-10-mobile-unigram-telegram-client-fuer-windows-10-steht-als-preview-bereit/)
 * 2016-06-08 [WindowsArea.de - Universal App für Telegram: Unigram macht weitere Fortschritte](https://windowsarea.de/2016/06/universal-app-fuer-telegram-unigram-macht-weitere-fortschritte/)
 * 2016-05-26 [WindowsArea.de - Operation Unigram: Erste UI-Konzepte für Telegram UWP fertiggestellt](https://windowsarea.de/2016/05/operation-unigram-erste-ui-konzepte-fuer-telegram-uwp-fertiggestellt/)
