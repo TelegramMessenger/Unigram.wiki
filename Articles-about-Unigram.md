@@ -22,7 +22,9 @@ A collection of media articles about Unigram ordered by country, from most recen
 
 ### Iran
 * 2017-05-25 [Winten.ir - یونیگرام آلفا به ورژن 0.2.157 آپدیت شد - وینتن](http://winten.ir/6438/%DB%8C%D9%88%D9%86%DB%8C%DA%AF%D8%B1%D8%A7%D9%85-%D8%A2%D9%84%D9%81%D8%A7-%D8%A8%D9%87-%D9%88%D8%B1%DA%98%D9%86-0-2-157-%D8%A2%D9%BE%D8%AF%DB%8C%D8%AA-%D8%B4%D8%AF/)
+* 2017-03-27 [winphone.ir - اپلیکیشن یونیورسال Unigram Preview (کلاینت غیر رسمی تلگرام) وارد استور ویندوز شد!](http://winphone.ir/unigram-preview-third-party-telegram-client-now-available-on-the-windows-10-store/)
 * 2017-03-26 [Winten.ir - اپلیکیشن Unigram Preview،کلاینت غیر رسمی تلگرام در استور ویندوز 10 منتشر شد - وینتن](http://winten.ir/6172/%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86-unigram-preview%D8%8C%DA%A9%D9%84%D8%A7%DB%8C%D9%86%D8%AA-%D8%BA%DB%8C%D8%B1-%D8%B1%D8%B3%D9%85%DB%8C-%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85-%D8%AF%D8%B1/)
+* 2016-07-23 [winphone.ir - گروهی از توسعه دهندگان در حال کار بر روی اپلیکیشن غیر رسمی تلگرام یونیورسال می باشند!](http://winphone.ir/a-team-of-developers-are-working-on-unofficial-uwp-telegram-app/)
 
 ### Italy
 * 2017-05-26 [WindowsBlogItalia - Unigram si aggiorna con chiamate, video messaggi e pagamenti](https://www.windowsblogitalia.com/2017/05/unigram-chiamate-e-altro/)
