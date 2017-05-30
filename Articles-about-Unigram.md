@@ -38,6 +38,9 @@ A collection of media articles about Unigram ordered by country, from most recen
 ### Russia
 * 2017-05-30 [Wincore - Unigram — универсальный клиент для Telegram](http://www.wincore.ru/programs/5690-unigram-universalnyy-klient-dlya-telegram.html)
 * 2017-03-27 [onetile - Unigram — неофициальный UWP-клиент мессенджера Telegram для Windows 10 и Windows 10 Mobile](https://onetile.ru/unigram-neoficialnyj-uwp-klient-messendzhera-telegram-dlya-windows-10-i-windows-10-mobile/)
+* 2017-03-27 [Community - Unigram Preview — неофициальный универсальный клиент Telegram](http://thecommunity.ru/microsoft/windows/windows10/4725-unigram-preview-neoficialnyy-universalnye-klient-telegram.html)
+* 2017-03-27 [wp-seven.ru - В магазине появилась универсальная версия Unigram Preview](http://wp-seven.ru/stat-i/novosti/v-magazine-poyavilas-universalnaya-versiya-unigram-preview.html)
+* 2017-03-26 [wp-seven.ru - В Unigram для Windows 10 частично появились звонки](http://wp-seven.ru/stat-i/novosti/v-unigram-dlya-windows-10-chastichno-poyavilis-zvonki.html)
 
 ### Spain
 * 2017-05-26 [WinPhone metro - Unigram recibe una actualización, ¡no te pierdas las mejoras!](https://winphonemetro.com/2017/05/unigram-uwp-llamadas-voz-pagos-mensajes-video-telescope)
