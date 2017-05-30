@@ -31,10 +31,14 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2017-05-26 [WindowsBlogItalia - Unigram si aggiorna con chiamate, video messaggi e pagamenti](https://www.windowsblogitalia.com/2017/05/unigram-chiamate-e-altro/)
 * 2017-03-27 [Windows Lover - Unigram Preview: il client alternativo per Telegram sbarca sullo Store di Windows 10](http://windowslover.it/unigram-preview-client-alternativo-telegram-sbarca-sullo-store-windows-10.html)
 * 2017-03-27 [WindowsBlogItalia - Unigram, l’app non ufficiale di Telegram per Windows 10 ora nel Windows Store](https://www.windowsblogitalia.com/2017/03/unigram-windows-store/)
+* 2017-03-27 [Tutto Windows - Unigram: ecco il client Telegram non ufficiale disponibile per Windows 10](http://www.tuttowindows.net/news/unigram-ecco-il-client-telegram-non-ufficiale-disponibile-per-windows-10-67812/)
 * 2016-09-21 [Windows Lover - Unigram (Telegram UWP) cresce e diventa abbastanza utilizzabile](http://windowslover.it/unigram-telegram-uwp-download.html)
 * 2016-12-08 [WindowsBlogItalia - Unigram ora disponibile anche per PC e tablet Windows 10](https://www.windowsblogitalia.com/2016/12/unigram-pc-windows-10/)
 * 2016-09-21 [WindowsBlogItalia - Anteprima di Unigram, un nuovo client universale di Telegram per Windows 10](https://www.windowsblogitalia.com/2016/09/unigram-anteprima/)
 * 2016-07-07 [Windows Lover - Il progetto Unigram: un’app universale per Telegram](http://windowslover.it/progetto-unigram-telegram-uwp.html)
+
+### Romania
+* 2016-08-05 [Windowsreport - Third-party Telegram app being developed for Windows 10](http://windowsreport.com/telegram-app-windows-10/)
 
 ### Russia
 * 2017-05-30 [Wincore - Unigram — универсальный клиент для Telegram](http://www.wincore.ru/programs/5690-unigram-universalnyy-klient-dlya-telegram.html)
@@ -53,6 +57,7 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2016-05-23 [OneWindows - Telegram podría tener una aplicación UWP desarrollada por usuarios de Reddit](http://onewindows.es/2016/05/telegram-uwp-desarrollada-usuarios-reddit/)
 
 ### United Kingdom
+* 2017-03-28 [AAWP - Unigram UWP brings Telegram to Windows 10](http://allaboutwindowsphone.com/flow/item/22100_Unigram_UWP_brings_Telegram_to.php)
 * 2017-03-27 [MSPoweruser - Unigram UWP app for Telegram messaging network now available in Preview](https://mspoweruser.com/unigram-uwp-app-telegram-messaging-network-now-available-preview/)
 
 ### United States
