@@ -33,6 +33,7 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2017-03-27 [Windows Lover - Unigram Preview: il client alternativo per Telegram sbarca sullo Store di Windows 10](http://windowslover.it/unigram-preview-client-alternativo-telegram-sbarca-sullo-store-windows-10.html)
 * 2017-03-27 [WindowsBlogItalia - Unigram, l’app non ufficiale di Telegram per Windows 10 ora nel Windows Store](https://www.windowsblogitalia.com/2017/03/unigram-windows-store/)
 * 2017-03-27 [Tutto Windows - Unigram: ecco il client Telegram non ufficiale disponibile per Windows 10](http://www.tuttowindows.net/news/unigram-ecco-il-client-telegram-non-ufficiale-disponibile-per-windows-10-67812/)
+* 2017-03-27 [Planet Mobile Italia - Unigram: un client di Telegram per gli utenti Windows Mobile!](http://planetmobileitalia.altervista.org/unigram-preview-windows-store/)
 * 2016-09-21 [Windows Lover - Unigram (Telegram UWP) cresce e diventa abbastanza utilizzabile](http://windowslover.it/unigram-telegram-uwp-download.html)
 * 2016-12-08 [WindowsBlogItalia - Unigram ora disponibile anche per PC e tablet Windows 10](https://www.windowsblogitalia.com/2016/12/unigram-pc-windows-10/)
 * 2016-09-21 [WindowsBlogItalia - Anteprima di Unigram, un nuovo client universale di Telegram per Windows 10](https://www.windowsblogitalia.com/2016/09/unigram-anteprima/)
