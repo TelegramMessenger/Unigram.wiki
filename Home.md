@@ -1,3 +1,4 @@
-Welcome to the Unigram wiki!
+![Unigram banner](http://unigram.me/img/meta/facebook/banner.jpg)
 
-It's a bit empty at the moment, but will fill up as time progresses.
+## What is Unigram?
+Unigram is an open-source third-party Telegram client, developed by the community for the community specifically for the Windows 10 platform.
