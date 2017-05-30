@@ -6,6 +6,7 @@
 * [Intro](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Introduction)
 
 **Developer Manual**
+* [Intro](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Introduction)
 * [Design guidelines](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Design)
 * [Voice commands](https://github.com/UnigramDev/Unigram/wiki/Voice-commands)
 
