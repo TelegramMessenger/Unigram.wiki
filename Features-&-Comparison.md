@@ -36,7 +36,7 @@ Sending photos, videos and files.
 |¯\\\_(ツ)\_/¯|✔️|✔️|❔|¯\\\_(ツ)\_/¯|
 
 ## Audio and Video messages
-Sending audio and video messages.
+Sending audio and video messages. Not considered playing capabilities of these media types in this table.
 
 | Feature | Mobile | Desktop | Xbox | Note |
 |:-------:|:-------:|:-------:|:-------:|:--------|
