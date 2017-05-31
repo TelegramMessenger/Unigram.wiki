@@ -28,7 +28,7 @@ Sending photos, videos and files.
 | Supported |✔️|✔️|❔||
 | Pictures |✔️|✔️|❔||
 | Take a<br>picture |✔️|✔️|❔|**Desktop**: capturing device needed, like a webcam.|
-| Quick select from<br>recent pictures|✔️|❌|❔||
+| Quick select from<br>recent pictures|✔️|✔️|❔||
 | Add caption to picture|✔️|✔️|❔|
 | Videos |✔️|✔️|❔||
 | Files |✔️|✔️|❔||
