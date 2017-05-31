@@ -7,6 +7,9 @@ A complete list of available Unigram features divided into Mobile, Desktop and X
 ⛔️ - Will not be implemented (see note).<br>
 ❔ - Not verified or tested.
 
+### Table of Contents
+* [Windows 10 and UWP specific](https://github.com/UnigramDev/Unigram/wiki/Features#windows-10-and-uwp-specific)
+
 ## Chat list
 The first thing we see when opening the app is the list of all our active chats. Not considering Contact list and search bar.
 
@@ -61,3 +64,13 @@ Sending audio and video messages. Not considered playing capabilities of these m
 |:-------:|:-------:|:-------:|:-------:|:--------|
 | Supported |✔️|✔️|✔️||
 | Quick reply |✔️|✔️|✔️||
+
+## Windows 10 and UWP specific
+Features unique to this platform.
+
+| Feature | Mobile | Desktop | Xbox | Note |
+|:-------:|:-------:|:-------:|:-------:|:--------|
+| Continuum |✔️|➖|➖|Only applicable to Mobile.|
+| System theme,<br>accent colour |✔️|✔️|✔️||
+| Live Tile |✔️|✔️|➖|Not applicable to Xbox.|
+| Text spellchecking |✔️|✔️|❔||
