@@ -17,7 +17,12 @@ Development started on May 23, 2016. The alpha version was officially released o
 Check out the [History](https://github.com/UnigramDev/Unigram/wiki/History-of-Unigram) of Unigram in greater detail.
 
 ### What is the origin of the name _Unigram_?
-Unigram is a contraction between _Universal_ since our app is UWP and _Telegram_ which is the underlying service. Do not confuse it with an [n-gram](https://en.wikipedia.org/wiki/N-gram) of size 1, often referred as "Unigram".  
+Unigram is a contraction between _Universal_ since our app is UWP and _Telegram_ which is the underlying service. Do not confuse it with an [n-gram](https://en.wikipedia.org/wiki/N-gram) of size 1, often referred as "Unigram".
+
+### When will I have a new build release?
+We release new builds only when it's meaningful, like when a new feature is implemented up to a usable state and some features need more time than others. We don't see much sense in scheduling releases if most of the times it means shipping unfinished software.
+
+In other words, Soon™️.
 
 ### Do you have a Privacy Policy?
 Sure, check [this](http://unigram.me/privacy.html) out.
