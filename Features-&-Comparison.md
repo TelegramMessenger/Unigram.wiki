@@ -1,17 +1,23 @@
-A complete list of available Unigram features compared to Telegram for Windows Phone and Telegram Desktop.
+A complete list of available Unigram features divided into Mobile, Desktop and Xbox.
 
 ### Legend
 ✔️ - Fully implemented as intended.<br>
 ⚠️ - Partially implemented, somewhat broken or simply still not mature enough.<br>
-❌ - Not implemented or unusable.<br>
+❌ - Not implemented yet or currently unusable.<br>
 ⛔️ - Will not be implemented (see note).
 
-### Notes
-* Telegram clients will never have ⛔️ marks as we are not aware of their future plans, will use ❌ instead.
-* Evaluating only the most recent stable versions freely available on the Microsoft Store.
+## Chat list
+Generally, the first thing we see when opening the app and it shows us our conversations. Not considering Contact list and search bar.
 
-### Notifications
-| Feature | Unigram | Telegram WP | Telegram Desktop | Note |
+| Feature | Mobile | Desktop | Xbox | Note |
 |:-------:|:-------:|:-------:|:-------:|:--------|
-| Supported |✔️|✔️|✔️| |
-| Quick reply |✔️|✔️|⚠️|**TG Desktop**: not available with "Use Windows Notifications" enabled.|
+| Supported |✔️|✔️|❔| |
+| Pin to top |✔️|✔️|❔||
+| Toggle notifications |✔️|✔️|❔ | Only for single person chat.|
+| View profile |❌|❌|❔||
+
+## Notifications
+| Feature | Mobile | Desktop | Xbox | Note |
+|:-------:|:-------:|:-------:|:-------:|:--------|
+| Supported |✔️|✔️|✔️||
+| Quick reply |✔️|✔️|✔️||
