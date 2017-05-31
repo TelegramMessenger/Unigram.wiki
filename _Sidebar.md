@@ -1,7 +1,7 @@
 **General Information**
 * [Home](https://github.com/UnigramDev/Unigram/wiki)
 * [History](https://github.com/UnigramDev/Unigram/wiki/History-of-Unigram)
-* [Features](https://github.com/UnigramDev/Unigram/wiki/Features-&-Comparison)
+* [Features](https://github.com/UnigramDev/Unigram/wiki/Features)
 
 **User Manual**
 * [Intro](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Introduction)
