@@ -12,6 +12,7 @@ A complete list of available Unigram features divided into Mobile, Desktop and X
 * [Chat types](https://github.com/UnigramDev/Unigram/wiki/Features#chat-types)
 * [Attachments](https://github.com/UnigramDev/Unigram/wiki/Features#attachments)
 * [Audio and Video messages](https://github.com/UnigramDev/Unigram/wiki/Features#audio-and-video-messages)
+* [Voice calls](https://github.com/UnigramDev/Unigram/wiki/Features#voice-calls)
 * [Notifications](https://github.com/UnigramDev/Unigram/wiki/Features#notifications)
 * [Windows 10 and UWP specific](https://github.com/UnigramDev/Unigram/wiki/Features#windows-10-and-uwp-specific)
 
@@ -63,6 +64,18 @@ Sending audio and video messages. Not considered playing capabilities of these m
 | Slide to cancel<br>audio recording |✔️|✔️|❔||
 | Record video<br>messages |❌|❌|❔||
 | Slide to cancel<br>video recording |❌|❌|❔||
+
+## Voice calls
+All that is related to voice calls through Unigram.
+
+| Feature | Mobile | Desktop | Xbox | Note |
+|:-------:|:-------:|:-------:|:-------:|:--------|
+| Make voice calls |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| Receive voice calls |⚠️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox).<br>**Mobile**: App must be open in foreground.|
+| 4 emoji<br>verification |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| End call |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| Calls list |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| Show call events<br>in chat |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
 
 ## Notifications
 | Feature | Mobile | Desktop | Xbox | Note |
