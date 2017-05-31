@@ -8,10 +8,12 @@ A complete list of available Unigram features divided into Mobile, Desktop and X
 ❔ - Not verified or tested.
 
 ### Table of Contents
+* [Chat list](https://github.com/UnigramDev/Unigram/wiki/Features#chat-list)
+* [Chat types](https://github.com/UnigramDev/Unigram/wiki/Features#chat-types)
+* [Attachments](https://github.com/UnigramDev/Unigram/wiki/Features#attachments)
+* [Audio and Video messages](https://github.com/UnigramDev/Unigram/wiki/Features#audio-and-video-messages)
+* [Notifications](https://github.com/UnigramDev/Unigram/wiki/Features#notifications)
 * [Windows 10 and UWP specific](https://github.com/UnigramDev/Unigram/wiki/Features#windows-10-and-uwp-specific)
-* [Chat list](https://github.com/UnigramDev/Unigram/wiki/Features/_edit#chat-list)
-* [Chat types](https://github.com/UnigramDev/Unigram/wiki/Features/_edit#chat-types)
-* [Attachments](https://github.com/UnigramDev/Unigram/wiki/Features/_edit#attachments)
 
 ## Chat list
 The first thing we see when opening the app is the list of all our active chats. Not considering Contact list and search bar.
