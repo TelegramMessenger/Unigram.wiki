@@ -1,4 +1,6 @@
-A complete list of available Unigram features divided into Mobile, Desktop and Xbox.
+_**NOTE**: This list is still largely incomplete. Last updated on 2017-05-31 at 18:08 CET._
+
+A list of available Unigram features divided into Mobile, Desktop and Xbox.
 
 ### Legend
 ✔️ - Fully implemented as intended.<br>
