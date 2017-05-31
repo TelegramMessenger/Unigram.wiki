@@ -92,3 +92,5 @@ Features unique to this platform.
 | System theme,<br>accent colour |✔️|✔️|✔️||
 | Live Tile |✔️|✔️|➖|Not applicable to Xbox.|
 | Text spellchecking |✔️|✔️|❔||
+| People app<br>integration |❌|❌|❔|Telegram contacts show up in People app but none of the functions work.|
+| Share contracts |❌|❌|❔|
