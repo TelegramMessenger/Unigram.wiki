@@ -35,6 +35,16 @@ Sending photos, videos and files.
 | Files |✔️|✔️|❔||
 |¯\\\_(ツ)\_/¯|✔️|✔️|❔|¯\\\_(ツ)\_/¯|
 
+## Audio and Video messages
+Sending audio and video messages.
+
+| Feature | Mobile | Desktop | Xbox | Note |
+|:-------:|:-------:|:-------:|:-------:|:--------|
+| Record audio<br>messages |✔️|✔️|❔||
+| Slide to cancel<br>audio recording |✔️|✔️|❔||
+| Record video<br>messages |❌|❌|❔||
+| Slide to cancel<br>video recording |❌|❌|❔||
+
 ## Notifications
 | Feature | Mobile | Desktop | Xbox | Note |
 |:-------:|:-------:|:-------:|:-------:|:--------|
