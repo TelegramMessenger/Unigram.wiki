@@ -20,6 +20,17 @@ The first thing we see when opening the app is the list of all our active chats.
 | Delete<br>conversation |✔️|✔️|❔| Only for single person chat.<br><br>**With touch**: long press on a chat to open context menu.<br>**With mouse**: right click on a chat to open context menu.|
 | <p>Show the full last message</p>(without opening the chat)|✔️|✔️|❔| Only works while hovering with the mouse over the chat, this is intended.<br><br>This is not possible with long touch press as it will conflict with the context menu.|
 
+## Chat types
+| Feature | Mobile | Desktop | Xbox | Note |
+|:-------:|:-------:|:-------:|:-------:|:--------|
+| Yourself |✔️|✔️|✔️||
+| Single person |✔️|✔️|✔️||
+| Group |✔️|✔️|✔️||
+| Supergroup |✔️|✔️|✔️||
+| Channel |✔️|✔️|✔️||
+| Bot |✔️|✔️|✔️||
+| Secret Chat |❌|❌|❌||
+
 ## Attachments
 Sending photos, videos and files.
 
