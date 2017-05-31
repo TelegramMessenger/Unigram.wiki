@@ -29,7 +29,8 @@ Sending photos, videos and files.
 | Pictures |✔️|✔️|❔||
 | Take a<br>picture |✔️|✔️|❔|**Desktop**: capturing device needed, like a webcam.|
 | Quick select from<br>recent pictures|✔️|✔️|❔||
-| Add caption to picture|✔️|✔️|❔|
+| Add caption to picture|✔️|✔️|❔||
+| Edit picture |❌|❌|❔||
 | Videos |✔️|✔️|❔||
 | Files |✔️|✔️|❔||
 |¯\\\_(ツ)\_/¯|✔️|✔️|❔|¯\\\_(ツ)\_/¯|
