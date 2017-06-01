@@ -54,6 +54,7 @@ Sending photos, videos and files.
 | Add caption to picture|✔️|✔️|❔||
 | Edit picture |❌|❌|❔||
 | Videos |✔️|✔️|❔||
+| Location |❌|❌|❔||
 | Files |✔️|✔️|❔||
 |¯\\\_(ツ)\_/¯|✔️|✔️|❔|¯\\\_(ツ)\_/¯|
 
