@@ -60,7 +60,9 @@ Project that allows running a full trusted desktop Win32 service to take advanta
 
 ## Unigram.Webview
 
+
 ## Unigram
+Main project responsible for the pages, logic and app behaviour.
 
 ## UnigramHost
 
