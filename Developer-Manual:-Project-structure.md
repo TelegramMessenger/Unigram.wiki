@@ -4,6 +4,7 @@ An overview of how Unigram is organized.
 * [Overview](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#overview)
 * [Assets](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#assets)
 * [Libraries](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#libraries)
+* [Unigram.Api](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigram.api)
 
 ## Overview
 An overview of how Unigram is organized.
@@ -25,3 +26,11 @@ Unigram/
 ├── UnigramHost
 └── Unigram.sln
 ```
+
+## Assets
+Contains the app and store logos with different background colours.
+
+## Libraries
+Contains the C/C++ libraries on which Unigram relies on.
+
+## Unigram.Api
