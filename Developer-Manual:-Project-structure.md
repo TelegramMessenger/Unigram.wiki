@@ -6,6 +6,10 @@ An overview of how Unigram is organized.
 * [Libraries](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#libraries)
 * [Unigram.Api](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramapi)
 * [Unigram.Core](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramcore)
+* [Unigram.DesktopService](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramdesktopservice)
+* [Unigram.Native.Shared](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnativeshared)
+* [Unigram.Native.Tasks](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnativetasks)
+* [Unigram.Native](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnative)
 
 ## Overview
 An overview of how Unigram is organized.
@@ -38,3 +42,12 @@ Contains the C/C++ libraries on which Unigram relies on.
 Project responsible for interfacing with the Telegram backend and exposing related classes to other projects.
 
 ## Unigram.Core
+
+## Unigram.DesktopService
+Project that allows running a full trusted desktop Win32 service to take advantage of Windows Desktop unique features.
+
+## Unigram.Native.Shared
+
+## Unigram.Native.Tasks
+
+## Unigram.Native
