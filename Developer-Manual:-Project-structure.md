@@ -4,7 +4,8 @@ An overview of how Unigram is organized.
 * [Overview](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#overview)
 * [Assets](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#assets)
 * [Libraries](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#libraries)
-* [Unigram.Api](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigram.api)
+* [Unigram.Api](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramapi)
+* [Unigram.Core](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramcore)
 
 ## Overview
 An overview of how Unigram is organized.
@@ -34,3 +35,6 @@ Contains the app and store logos with different background colours.
 Contains the C/C++ libraries on which Unigram relies on.
 
 ## Unigram.Api
+Project responsible for interfacing with the Telegram backend and exposing related classes to other projects.
+
+## Unigram.Core
