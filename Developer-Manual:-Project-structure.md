@@ -56,6 +56,8 @@ Project that allows running a full trusted desktop Win32 service to take advanta
 
 ## Unigram.Native
 
+## Unigram.Tasks
+
 ## Unigram.Webview
 
 ## Unigram
