@@ -10,7 +10,7 @@
 * [Intro](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Introduction)
 * [Design guidelines](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Design)
 * [Project structure](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure)
-* [Voice commands](https://github.com/UnigramDev/Unigram/wiki/Voice-commands)
+* [Voice commands](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Voice-commands)
 
 **Support**
 * [Contact](https://github.com/UnigramDev/Unigram/wiki/Contact)
