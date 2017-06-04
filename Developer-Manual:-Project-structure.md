@@ -21,23 +21,43 @@ An overview of how Unigram is organized.
 
 ```
 Unigram/
-├── Assets
-├── Libraries
-├── Unigram.Api
-├── Unigram.Core
-├── Unigram.DesktopService
-├── Unigram.Native.Shared
-├── Unigram.Native.Tasks
-├── Unigram.Native
-├── Unigram.Tasks
-├── Unigram.Webview
-├── Unigram
-├── UnigramHost
+├── Assets/
+├── Libraries/
+├── Unigram.Api/
+├── Unigram.Core/
+├── Unigram.DesktopService/
+├── Unigram.Native.Shared/
+├── Unigram.Native.Tasks/
+├── Unigram.Native/
+├── Unigram.Tasks/
+├── Unigram.Webview/
+├── Unigram/
+├── UnigramHost/
 └── Unigram.sln
 ```
 
 ## Assets
-Contains the app and store logos with different background colours.
+Contains the app and store logos. Both store and app logos are divided in four folders, each one for with a specific background colour.
+```
+Assets/
+├── Square44x44Logo/
+│   ├── Debug/
+│   ├── Preview/
+│   ├── Production/
+│   └── Release/
+│
+└── StoreLogo/
+    ├── Debug/
+    ├── Preview/
+    ├── Production/
+    └── Release/
+```
+This diversification was created so that, in the event of having multiple installations of Unigram on the same device from different sources (e.g. having both Store and debug version), one can easily recognize which one is which.
+
+* **Debug**: purple
+* **Preview**: yellow
+* **Production**: transparent
+* **Release**: gray
 
 ## Libraries
 Contains the C/C++ libraries on which Unigram relies on.
