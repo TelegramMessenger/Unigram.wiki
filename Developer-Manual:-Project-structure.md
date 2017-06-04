@@ -10,6 +10,11 @@ An overview of how Unigram is organized.
 * [Unigram.Native.Shared](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnativeshared)
 * [Unigram.Native.Tasks](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnativetasks)
 * [Unigram.Native](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramnative)
+* [Unigram.Tasks](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramtasks)
+* [Unigram.Webview](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramwebview)
+* [Unigram](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigram)
+* [UnigramHost](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramhost)
+* [Unigram.sln](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Project-structure#unigramsln)
 
 ## Overview
 An overview of how Unigram is organized.
@@ -25,7 +30,6 @@ Unigram/
 ├── Unigram.Native.Tasks
 ├── Unigram.Native
 ├── Unigram.Tasks
-├── Unigram.WebView
 ├── Unigram.Webview
 ├── Unigram
 ├── UnigramHost
@@ -51,3 +55,12 @@ Project that allows running a full trusted desktop Win32 service to take advanta
 ## Unigram.Native.Tasks
 
 ## Unigram.Native
+
+## Unigram.Webview
+
+## Unigram
+
+## UnigramHost
+
+## Unigram.sln
+Master project VS solution file.
