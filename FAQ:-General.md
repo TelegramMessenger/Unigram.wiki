@@ -22,10 +22,10 @@ Unigram is a contraction between _Universal_ since our app is UWP and _Telegram_
 ### When will I have a new build release?
 We release new builds only when it's meaningful, like when a new feature is implemented up to a usable state and some features need more time than others. We don't see much sense in scheduling releases if most of the times it means shipping unfinished software.
 
+In other words, Soon™️.
+
 ### Why can't I create secret chats?
 Secret chats are not available at the moment in Unigram. In the current state of development of Unigram, user content is not locally stored on the device and since secret chats are not stored in the cloud, there is no way of having this type of conversation.
-
-In other words, Soon™️.
 
 ### Do you have a Privacy Policy?
 Sure, check [this](http://unigram.me/privacy.html) out.
