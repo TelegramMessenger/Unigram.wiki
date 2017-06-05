@@ -5,6 +5,7 @@
 
 **User Manual**
 * [Intro](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Introduction)
+* [Shortcuts](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Shortcuts)
 
 **Developer Manual**
 * [Intro](https://github.com/UnigramDev/Unigram/wiki/Developer-Manual:-Introduction)
