@@ -1,4 +1,4 @@
-# Voice commands supportwd by Unigram #
+# Voice commands supported by Unigram #
 
 ## List of voice commands ##
 
