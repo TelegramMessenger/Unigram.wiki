@@ -1,5 +1,5 @@
 ### Premise
-When Microsoft introduced The Universal Windows Platform along Windows 10, most of us tech heads were amazed by the idea. Add [Continuum](https://www.microsoft.com/en-us/windows/continuum) to the mix and for sure many jumped on the Hype train.
+When Microsoft introduced The Universal Windows Platform along Windows 10, most of us tech-heads were amazed by the idea. Add [Continuum](https://www.microsoft.com/en-us/windows/continuum) to the mix and for sure many jumped on the Hype train.
 
 > "The same app that runs on my PC also running on my phone? Wait, I can also use my phone as a PC? Shut up and take my money!" - Ikarago, 2015
 
