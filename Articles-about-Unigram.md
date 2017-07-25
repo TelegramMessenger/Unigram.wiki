@@ -1,6 +1,6 @@
 A collection of media articles about Unigram ordered by country, from most recent to oldest. Date Format is YYYY-MM-DD.
 
-51 articles, 27 unique websites, 13 countries 💖
+52 articles, 28 unique websites, 13 countries 💖
 
 ### Brazil
 * 2017-05-26 [tudocelular.com - Antes do oficial: Unigram, cliente para Telegram, recebe suporte a chamadas VOIP e outras novidades](https://www.tudocelular.com/windows/noticias/n94061/unigram-cliente-telegram-chamada-voz.html)
@@ -19,6 +19,8 @@ A collection of media articles about Unigram ordered by country, from most recen
 * 2016-05-23 [WindowsArea.de - Ambitioniertes Reddit-Projekt sucht Mitstreiter für Telegram Universal App](http://windowsarea.de/2016/05/ambitioniertes-reddit-projekt-sucht-mitstreiter-fuer-telegram-universal-app/)
 
 ### India
+* 2017-07-23 [WinCentral - Unigram UWP App Gets a Big Update on Windows 10 (0.4.518)]
+(https://thewincentral.com/telegram-client-unigram-windows-10/)
 * 2017-05-26 [Windows Latest - UWP Unigram App updated with Calls functionality and more in latest update](http://www.windowslatest.com/2017/05/26/uwp-unigram-app-updated-calls-functionality-latest-update/)
 * 2017-04-14 [Windows Latest - Unigram for Windows 10 and Windows 10 Mobile updated with new features](http://www.windowslatest.com/2017/04/14/unigram-windows-10-windows-10-mobile-updated-new-features/)
 * 2017-03-27 [Windows Latest - Unigram UWP app now available in Preview](http://www.windowslatest.com/2017/03/27/unigram-uwp-app-now-available-preview/)
