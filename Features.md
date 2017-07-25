@@ -95,5 +95,5 @@ Features unique to this platform.
 | System theme,<br>accent colour |✔️|✔️|✔️||
 | Live Tile |✔️|✔️|➖|Not applicable to Xbox.|
 | Text spellchecking |✔️|✔️|⚠️|**Xbox**: Spellchecking/auto words are integrated in the virtual keyboard, not in the textbox.|
-| People app<br>integration |❌|❌|❌|Telegram contacts show up in People app but none of the functions work.<br>**Xbox**: There is no People-app for Xbox.|
+| People app<br>integration |❌|❌|❌|Telegram contacts show up in People app but none of the functions work.<br><br>**Xbox**: There is no People-app for Xbox.|
 | Share contracts |❌|❌|❌|**Desktop & Mobile**: Share Target contracts have been temporarily disabled.|
