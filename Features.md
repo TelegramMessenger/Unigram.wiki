@@ -26,7 +26,7 @@ The first thing we see when opening the app is the list of all our active chats.
 | Supported |✔️|✔️|✔️| |
 | Pin to top |✔️|✔️|✔️|**With touch**: long press on a chat to open context menu.<br>**With mouse**: right click on a chat to open context menu.<br>**With controller**: Press the Menu-button on the controller to open the context menu.|
 | Toggle<br>notifications |✔️|✔️|✔️| Only for single person chat.<br><br>**With touch**: long press on a chat to open context menu.<br>**With mouse**: right click on a chat to open context menu.|
-| View profile |❌|❌|❌|Only for single person chat.|
+| View profile |✔️|✔️|✔️|Only for single person chat.|
 | Clear history |⚠️|⚠️|⚠️|History is always cleared locally but not always on other devices [#288](https://github.com/UnigramDev/Unigram/issues/288).<br><br>**With touch**: long press on a chat to open context menu.<br>**With mouse**: right click on a chat to open context menu.|
 | Delete<br>conversation |✔️|✔️|✔️| Only for single person chat.<br><br>**With touch**: long press on a chat to open context menu.<br>**With mouse**: right click on a chat to open context menu.<br>**With controller**: Press the Menu-button on the controller to open the context menu.|
 | <p>Show the full last message</p>(without opening the chat)|✔️|✔️|❌| Only works while hovering with the mouse over the chat, this is intended.<br><br>This is not possible with long touch press as it will conflict with the context menu.|
@@ -65,8 +65,8 @@ Sending audio and video messages. Not considered playing capabilities of these m
 |:-------:|:-------:|:-------:|:-------:|:--------|
 | Record audio<br>messages |✔️|✔️|❌|**Xbox**: The button is visible, but voice recording won't work|
 | Slide to cancel<br>audio recording |✔️|✔️|⚠️|**Xbox**: To cancel a recording, start at the recording-button, slide the Left-thumbstick to the left while holding the A-button.|
-| Record video<br>messages |❌|❌|❌||
-| Slide to cancel<br>video recording |❌|❌|❌||
+| Record video<br>messages |✔️|✔️|❌||
+| Slide to cancel<br>video recording |✔️|✔️|❌||
 
 ## Voice calls
 All that is related to voice calls through Unigram.
@@ -95,5 +95,5 @@ Features unique to this platform.
 | System theme,<br>accent colour |✔️|✔️|✔️||
 | Live Tile |✔️|✔️|➖|Not applicable to Xbox.|
 | Text spellchecking |✔️|✔️|⚠️|**Xbox**: Spellchecking/auto words are integrated in the virtual keyboard, not in the textbox.|
-| People app<br>integration |❌|❌|❌|Telegram contacts show up in People app but none of the functions work.<br><br>**Xbox**: There is no People-app for Xbox.|
+| People app<br>integration |❌|❌|⛔️|Telegram contacts show up in People app but none of the functions work.<br><br>**Xbox**: There is no People-app for Xbox.|
 | Share contracts |❌|❌|❌|**Desktop & Mobile**: Share Target contracts have been temporarily disabled.|
