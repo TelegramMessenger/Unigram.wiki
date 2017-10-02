@@ -1,4 +1,4 @@
-_**NOTE**: This list is still largely incomplete. Last updated on 2017-07-25 at 03:17 CET._
+_**NOTE**: This list is still largely incomplete. Last updated on 2017-10-01 at 12:11 CET._
 
 A list of available Unigram features divided into Mobile, Desktop and Xbox.
 
