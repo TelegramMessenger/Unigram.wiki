@@ -40,7 +40,7 @@ The first thing we see when opening the app is the list of all our active chats.
 | Supergroup |✔️|✔️|✔️||
 | Channel |✔️|✔️|✔️||
 | Bot |✔️|✔️|✔️||
-| Secret Chat |❌|❌|❌|[Why can't I use secret chats?](https://github.com/UnigramDev/Unigram/wiki/FAQ:-General#why-cant-i-create-secret-chats)|
+| Secret Chat |✔️|✔️|✔️||
 
 ## Attachments
 Sending photos, videos and files.
