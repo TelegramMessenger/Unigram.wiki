@@ -24,9 +24,6 @@ We release new builds only when it's meaningful, like when a new feature is impl
 
 In other words, Soon™️.
 
-### Why can't I use secret chats?
-Secret chats are not available at the moment in Unigram. In the current state of development of Unigram, user content is not locally stored on the device and since secret chats are not stored in the cloud, there is no way of having this type of conversation.
-
 ### Do you have a Privacy Policy?
 Sure, check [this](http://unigram.me/privacy.html) out.
 
