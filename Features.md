@@ -73,10 +73,10 @@ All that is related to voice calls through Unigram.
 
 | Feature | Mobile | Desktop | Xbox | Note |
 |:-------:|:-------:|:-------:|:-------:|:--------|
-| Make voice calls |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
-| Receive voice calls |⚠️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox).<br>**Mobile**: App must be open in foreground.|
-| 4 emoji<br>verification |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
-| End call |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| Make voice calls |❌|❌|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| Receive voice calls |❌|❌|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox).<br>**Mobile**: App must be open in foreground.|
+| 4 emoji<br>verification |❌|❌|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
+| End call |❌|❌|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
 | Calls list |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
 | Show call events<br>in chat |✔️|✔️|⛔️|**Xbox**: [VoIP APIs not supported](https://docs.microsoft.com/en-us/uwp/extension-sdks/uwp-limitations-on-xbox). |
 
