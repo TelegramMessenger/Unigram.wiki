@@ -25,7 +25,7 @@ We release new builds only when it's meaningful, like when a new feature is impl
 In other words, Soon™️.
 
 ### Do you have a Privacy Policy?
-Sure, check [this](http://unigram.me/privacy.html) out.
+Sure, check [this](https://telegram.org/privacy) out.
 
 ### Why is the User Manual lacking in a lot of areas? Update it!
 As we state in the [intro](https://github.com/UnigramDev/Unigram/wiki/User-Manual:-Introduction), the user manual covers only areas that are significantly different from the Telegram official client for Windows and Windows Phone.
