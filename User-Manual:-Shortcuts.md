@@ -1,4 +1,4 @@
-Unigram features a series of keyboard shortcuts to make chatting a bit easier.
+List of keyboard shortcuts implemented in Unigram
 
 **Note**: these work also on Mobile and Xbox but, of course, you need a keyboard connected.
 
