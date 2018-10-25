@@ -1,8 +1,3 @@
-<p align="center">
-<img src="http://unigram.me/img/meta/facebook/banner.jpg" width="60%" alt="Unigram banner">
-</p>
-
-➡️ _Use the sidebar to navigate through the Wiki_ ➡️ 
 
 Unigram is a third-party Telegram client specifically designed for the Windows 10 platform. 
 
