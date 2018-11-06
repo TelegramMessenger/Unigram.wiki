@@ -6,4 +6,5 @@ Unigram lacks the following features:
 * Admin recent actions functions (limited interaction with media, messages and people in this section, even though it's been implemented)
 * [Deep Linking](https://core.telegram.org/bots#deep-linking)
 * Gif preview
+* Custom themes support
 
