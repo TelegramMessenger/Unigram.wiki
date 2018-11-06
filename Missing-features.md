@@ -3,8 +3,8 @@ Unigram lacks the following features:
 * Live location ;
 * In-app music/audio player;
 * Zoom in photo viewer (just right click/long press and open with gallery app as workaround);
-* Admin recent actions functions (limited interaction with media, messages and people in this section, even though it's been implemented)
-* [Deep Linking](https://core.telegram.org/bots#deep-linking)
-* Gif preview
-* Custom themes support
+* Admin recent actions functions (limited interaction with media, messages and people in this section, even though it's been implemented);
+* [Deep Linking](https://core.telegram.org/bots#deep-linking);
+* Gif preview;
+* Custom themes support.
 
