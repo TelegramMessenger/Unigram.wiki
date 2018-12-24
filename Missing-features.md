@@ -8,3 +8,5 @@ Unigram lacks the following features:
 * Gif preview;
 * Custom themes support.
 
+As Unigram is based on TDlib you can check also [TDLib missing features](https://telegra.ph/Features-not-supported-by-TDLib-12-23).
+
