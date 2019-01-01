@@ -13,6 +13,7 @@ Unigram is free software, both as in free beer and as in free speech.
 
 ### How old is Unigram?
 Development started on May 23, 2016. The alpha version was officially released on the Microsoft Store as a preview on March 27, 2017.
+From the beginning of 2018 Unigram has been rewritten from scratch to support TDlib
 
 
 ### What is the origin of the name _Unigram_?
@@ -22,6 +23,9 @@ Unigram is a contraction between _Universal_ since our app is UWP and _Telegram_
 We release new builds only when it's meaningful, like when a new feature is implemented up to a usable state and some features need more time than others. We don't see much sense in scheduling releases if most of the times it means shipping unfinished software.
 
 In other words, Soon™️.
+
+### How can I help with translations?
+Unigram uses the same translations as Telegram for Android, so if something is wrong or missing, you can check [here](https://translations.telegram.org/en/android/).
 
 ### Do you have a Privacy Policy?
 Sure, check [this](https://telegram.org/privacy) out.
