@@ -1,1 +1,0 @@
-Unigram uses the same translations of Telegram for Android, in case something is missing or not translated properly, you can give your contribution [here](https://translations.telegram.org/en/android/)
