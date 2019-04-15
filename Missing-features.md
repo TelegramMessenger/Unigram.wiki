@@ -1,5 +1,5 @@
 Unigram lacks the following features:
-* Live location ;
+* Live location;
 * In-app music/audio player;
 * Admin recent actions functions (limited interaction with media, messages and people in this section, even though it's been implemented);
 * [Deep Linking](https://core.telegram.org/bots#deep-linking);
