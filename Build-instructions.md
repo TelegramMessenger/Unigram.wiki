@@ -38,3 +38,5 @@ The app uses the following NuGet packages to work:
 * [Win2D.uwp](https://www.nuget.org/packages/Win2D.uwp/)
 
 The project also relies on `libogg`, `libopus`, `libopusfile`, `libwebp` and `libtgvoip` that are included in the repository.
+
+**IMPORTANT: At the moment some components of Unigram aren't open source, so you will probably get errors and be unable to build. Build instructions are provided as-is, just in the hope they can be useful**
