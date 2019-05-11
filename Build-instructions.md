@@ -39,4 +39,4 @@ The app uses the following NuGet packages to work:
 
 The project also relies on `libogg`, `libopus`, `libopusfile`, `libwebp` and `libtgvoip` that are included in the repository.
 
-**IMPORTANT: At the moment some components of Unigram aren't open source, so you will probably get errors and be unable to build. Build instructions are provided as-is, just in the hope they can be useful**
+**Important: At the moment some Unigram components aren't publicly available on GitHub. If you are interested in them, you can request access to them by creating [a new issue](https://github.com/UnigramDev/Unigram/issues/new) or by asking in our [Telegram group](https://t.me/joinchat/AksYVT851orHk0VzQr0LdQ).**
