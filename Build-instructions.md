@@ -26,6 +26,7 @@ The following tools and SDKs are mandatory for the project development:
     * Universal Windows Platform tools
     * Windows 10 SDK 17134
     * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/)
+    * [TonLib for Universal Windows Platform](https://github.com/ton-blockchain/ton)
 
 ## Dependencies
 The app uses the following NuGet packages to work:
@@ -38,5 +39,3 @@ The app uses the following NuGet packages to work:
 * [Win2D.uwp](https://www.nuget.org/packages/Win2D.uwp/)
 
 The project also relies on `libogg`, `libopus`, `libopusfile`, `libwebp` and `libtgvoip` that are included in the repository.
-
-**Important: At the moment some Unigram components aren't publicly available on GitHub. If you are interested in them, you can request access to them by creating [a new issue](https://github.com/UnigramDev/Unigram/issues/new) or by asking in our [Telegram group](https://t.me/joinchat/AksYVT851orHk0VzQr0LdQ).**
