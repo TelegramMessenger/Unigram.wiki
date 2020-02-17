@@ -19,7 +19,7 @@ namespace Unigram
 
 ## Requirements
 The following tools and SDKs are mandatory for the project development:
-* Visual Studio 2017, with
+* Visual Studio 2019, with
     * .NET Native
     * .NET Framework 4.7 SDK
     * NuGet package manager
