@@ -26,7 +26,7 @@ The following tools and SDKs are mandatory for the project development:
     * Universal Windows Platform tools
     * Windows 10 SDK 17134
     * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/)
-    * [TonLib for Universal Windows Platform](https://github.com/ton-blockchain/ton)
+    * [TonLib fork for Universal Windows Platform](https://github.com/UnigramDev/ton)
 
 ## Dependencies
 The app uses the following NuGet packages to work:
