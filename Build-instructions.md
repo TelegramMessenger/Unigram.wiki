@@ -19,15 +19,14 @@ namespace Unigram
 
 ## Requirements
 The following tools and SDKs are mandatory for the project development:
-* Visual Studio 2019, with
+* Visual Studio 2017/2019, with
     * .NET Native
     * .NET Framework 4.7 SDK
     * NuGet package manager
     * Universal Windows Platform tools
     * Windows 10 SDK 17134
     * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/)
-    * [TonLib fork for Universal Windows Platform](https://github.com/UnigramDev/ton)
-
+    
 ## Dependencies
 The app uses the following NuGet packages to work:
 * [Autofac](https://www.nuget.org/packages/Autofac/)
