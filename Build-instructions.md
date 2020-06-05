@@ -25,7 +25,8 @@ The following tools and SDKs are mandatory for the project development:
     * NuGet package manager
     * Universal Windows Platform tools
     * Windows 10 SDK 17134
-    * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/)
+    * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/). To compile it use [TDLib site](https://tdlib.github.io/td/build.html?language=C%23) and select `Universal Windows Platform`
+
     
 ## Dependencies
 The app uses the following NuGet packages to work:
