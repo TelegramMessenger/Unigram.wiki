@@ -17,7 +17,9 @@ INSERT IMAGE
 While being in the Diagnostic settings, under `TDLib Logs` select `Verbosity level` and set it to `Debug`.
 
 ### Sending a log file to a user
-Navigate to the Diagnostics settings, select `Verbosity level` and set it to `Assert`, then click the item below (marked as `tdlib_log.txt`), a dialog will open and you will be able to pick a chat where to send the file.
+To send logs through the app you must disable them first:
+Navigate to the Diagnostics settings, select `Verbosity level` and set it to `Assert`.
+You can now click on the item below (marked as `tdlib_log.txt`): a dialog will open and you will be able to pick a chat where to send the file.
 
 ### Finding the log file manually
 
