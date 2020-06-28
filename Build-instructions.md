@@ -25,11 +25,7 @@ The following tools and SDKs are mandatory for the project development:
     * NuGet package manager
     * Universal Windows Platform tools
     * Windows 10 SDK 17134
-    * [TDLib for Universal Windows Platform](https://github.com/tdlib/td/). To compile it use [TDLib site](https://tdlib.github.io/td/build.html?language=C%23) and select `Universal Windows Platform`. 
-        * Do not enter `git checkout v1.6.0` because we're using more recent library. 
-        * Instead of `powershell -ExecutionPolicy ByPass ./build.ps1 -mode clean` execute `powershell -ExecutionPolicy ByPass ./build.ps1 -vcpkg_root ../../vcpkg -mode clean`. 
-        * Do not execute last three lines, go straight to `td\example\uwp\build-uwp\vsix` and install `tdlib.vsix`. 
-        * Or you just can use compiled version from [here](https://t.me/unigraminsiders/288032).
+    * [TDLib for Universal Windows Platform](https://tdlib.github.io/td/build.html?language=C%23)
     
 ## Dependencies
 The app uses the following NuGet packages to work:
