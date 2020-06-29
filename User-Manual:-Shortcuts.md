@@ -86,33 +86,41 @@
             <td class="column2 style1 s">Ctrl + Shift + N</td>
           </tr>
           <tr class="row20">
-            <td class="column0 style2 s style2" rowspan="7">Filters</td>
-            <td class="column1 style1 s">All chats</td>
-            <td class="column2 style1 s">F1</td>
+            <td class="column0 style2 s style2" rowspan="9">Folders</td>
+            <td class="column1 style1 s">First folder</td>
+            <td class="column2 style1 s">Ctrl + 1</td>
           </tr>
           <tr class="row21">
-            <td class="column1 style1 s">Users</td>
-            <td class="column2 style1 s">F2</td>
+            <td class="column1 style1 s">Second folder</td>
+            <td class="column2 style1 s">Ctrl + 2</td>
           </tr>
           <tr class="row22">
-            <td class="column1 style1 s">Bots</td>
-            <td class="column2 style1 s">F3</td>
+            <td class="column1 style1 s">Third folder</td>
+            <td class="column2 style1 s">Ctrl + 3</td>
           </tr>
           <tr class="row23">
-            <td class="column1 style1 s">Groups</td>
-            <td class="column2 style1 s">F4</td>
+            <td class="column1 style1 s">Forth folder</td>
+            <td class="column2 style1 s">Ctrl + 4</td>
           </tr>
           <tr class="row24">
-            <td class="column1 style1 s">Channels</td>
-            <td class="column2 style1 s">F5</td>
+            <td class="column1 style1 s">Fifth folder</td>
+            <td class="column2 style1 s">Ctrl + 5</td>
           </tr>
           <tr class="row25">
-            <td class="column1 style1 s">Unread chats</td>
-            <td class="column2 style1 s">F6</td>
+            <td class="column1 style1 s">Sixth folder</td>
+            <td class="column2 style1 s">Ctrl + 6</td>
           </tr>
           <tr class="row26">
-            <td class="column1 style1 s">Unmuted chats</td>
-            <td class="column2 style1 s">F7</td>
+            <td class="column1 style1 s">Seventh folder</td>
+            <td class="column2 style1 s">Ctrl + 7</td>
+          </tr> 
+          <tr class="row27">
+            <td class="column1 style1 s">Eighth folder</td>
+            <td class="column2 style1 s">Ctrl + 8</td>
+          </tr>
+          <tr class="row28">
+            <td class="column1 style1 s">Ninth folder</td>
+            <td class="column2 style1 s">Ctrl + 9</td>
           </tr>
           <tr class="row27">
             <td class="column0 style2 s style2" rowspan="6">Other shortcuts</td>
@@ -151,3 +159,6 @@
     </table>
   </body>
 </html>
+
+          
+          
